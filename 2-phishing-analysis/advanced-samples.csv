@@ -1,0 +1,4 @@
+case,from_domain,reply_to_domain,auth_result,expected_review
+P1,example.invalid,other.invalid,fail,suspicious
+P2,example.invalid,example.invalid,pass,context_required
+P3,example.invalid,example.invalid,none,insufficient_evidence
