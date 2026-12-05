@@ -1,0 +1,4 @@
+case,signal,asset,confidence,impact
+A1,failed_logons,workstation,medium,low
+A2,privileged_change,domain_controller,high,high
+A3,suspicious_email,mailbox,low,medium

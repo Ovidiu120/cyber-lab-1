@@ -1,0 +1,1 @@
+Experimental examples. Sigma rules identify individual events, not confirmed attacks. Wazuh XML requires decoder and local ID collision checks; validate with wazuh-logtest before deployment. SPL expects imported CSV and parsed timestamps. KQL expects Sentinel SecurityEvent schema, not the CSV. No SIEM execution performed.

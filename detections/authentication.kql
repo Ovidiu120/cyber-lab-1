@@ -1,0 +1,5 @@
+// Sentinel SecurityEvent table; requires Windows Security Events connector.
+SecurityEvent
+| where EventID == 4625
+| summarize Failures=count() by bin(TimeGenerated, 5m), IpAddress, Account
+| where Failures >= 5

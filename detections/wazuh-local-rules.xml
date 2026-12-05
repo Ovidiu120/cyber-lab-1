@@ -1,0 +1,7 @@
+<group name="local,windows,">
+  <rule id="100100" level="5">
+    <decoded_as>json</decoded_as>
+    <field name="win.system.eventID">^4625$</field>
+    <description>Windows failed logon - lab candidate</description>
+  </rule>
+</group>
