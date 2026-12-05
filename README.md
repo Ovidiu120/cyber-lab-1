@@ -20,3 +20,16 @@ Educational cybersecurity labs using synthetic evidence. No production incidents
 
 ## Workflow
 Review evidence, validate hypotheses, classify severity, document response and record actual results. New labs are starter exercises awaiting hands-on validation. Detection examples require environment-specific configuration. GRC exercises are illustrative, not certification audits.
+
+## Portfolio resources
+
+- [Interactive SOC dashboard](dashboard/) — open index.html locally.
+- [Detection engineering](detections/)
+- [Python tools](tools/) — generate logs with `python tools/generate_logs.py output.csv --count 600`.
+- [ATT&CK coverage](docs/mitre-coverage.md)
+- [Incident response playbooks](docs/playbooks.md)
+- [Synthetic case report](docs/case-report.md)
+- [Interview practice](docs/interview.md)
+- [Validation ledger](docs/validation.md)
+
+Run `python -m unittest discover -s tests -v` and `python -m unittest discover -s 8-ioc-scanner -v` from the repository root. Browser and SIEM validation remain manual.
