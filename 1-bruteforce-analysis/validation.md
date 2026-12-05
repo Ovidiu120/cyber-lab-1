@@ -1,0 +1,2 @@
+# Validation plan
+Import synthetic authentication events with timestamp, src_ip, user and action fields. Generate five failures from one source within a five-minute bucket and four from another. Expected: only the first group alerts. Fixed buckets can miss attacks crossing boundaries. Investigate successful logins, MFA and legitimate retries before escalation. MITRE ATT&CK T1110.001. Execution status: not run.

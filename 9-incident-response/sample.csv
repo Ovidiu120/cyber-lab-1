@@ -1,0 +1,4 @@
+time,event,user
+10:00Z,failed_login,alice
+10:05Z,successful_login,alice
+10:10Z,user_denies_login,alice

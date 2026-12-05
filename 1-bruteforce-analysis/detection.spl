@@ -1,0 +1,4 @@
+index=lab sourcetype=auth_csv action=failure
+| bin _time span=5m
+| stats count by _time src_ip user
+| where count >= 5

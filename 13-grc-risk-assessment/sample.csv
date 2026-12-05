@@ -1,0 +1,3 @@
+risk,likelihood,impact,owner
+Weak MFA,4,5,IT
+Missing backups,3,5,Operations

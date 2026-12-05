@@ -1,18 +1,22 @@
 # SOC Analyst Lab Portfolio
 
-A collection of simulated cybersecurity investigations focused on entry-level security operations. These are educational labs, not production incidents.
+Educational cybersecurity labs using synthetic evidence. No production incidents or unperformed tool results are claimed.
 
-| Lab | Focus |
-| --- | --- |
-| [Brute Force Analysis](1-bruteforce-analysis/) | Authentication log analysis and mitigation |
-| [Phishing Analysis](2-phishing-analysis/) | Email triage and suspicious indicators |
-| [SOC Alert Dashboard](3-soc-alert-dashboard/) | Alert classification and incident prioritization |
+## Labs
 
-## Investigation workflow
-1. Review available evidence and establish scope.
-2. Identify suspicious indicators and alternative explanations.
-3. Classify severity and document findings.
-4. Recommend containment, remediation and follow-up.
+- [Brute Force Analysis](1-bruteforce-analysis/)
+- [Phishing Analysis](2-phishing-analysis/)
+- [SOC Alert Dashboard](3-soc-alert-dashboard/)
+- [Windows Event Log Investigation](4-windows-event-investigation/)
+- [Splunk SIEM Detection](5-splunk-detection/)
+- [Wireshark Network Traffic Analysis](6-network-traffic-analysis/)
+- [Security Onion Investigation](7-security-onion/)
+- [Python IOC Scanner](8-ioc-scanner/)
+- [Incident Response Case Study](9-incident-response/)
+- [Malware Analysis Foundations](10-malware-analysis/)
+- [Vulnerability Assessment](11-vulnerability-assessment/)
+- [Active Directory Security Monitoring](12-active-directory-monitoring/)
+- [GRC Risk Assessment](13-grc-risk-assessment/)
 
-## Validation
-Existing labs use simulated evidence. Tool-specific execution results and screenshots should be added only after completing the relevant exercises.
+## Workflow
+Review evidence, validate hypotheses, classify severity, document response and record actual results. New labs are starter exercises awaiting hands-on validation. Detection examples require environment-specific configuration. GRC exercises are illustrative, not certification audits.

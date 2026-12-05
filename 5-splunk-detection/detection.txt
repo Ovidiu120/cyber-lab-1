@@ -1,0 +1,1 @@
+index=lab sourcetype=lab_auth action=failure | bin _time span=5m | stats count by _time src_ip user | where count >= 3

@@ -1,0 +1,1 @@
+source.ip:192.0.2.10 AND destination.ip:198.51.100.20
